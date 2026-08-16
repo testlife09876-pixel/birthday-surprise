@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+/* ===== BIRTHDAY CREATOR - PREMIUM ELDERLY-FRIENDLY UI ===== */
+
+body {
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Main headings */
+h1 {
+  font-size: clamp(2.8rem, 12vw, 4.5rem) !important;
+  line-height: 1.12 !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.04em !important;
+}
+
+h2 {
+  font-size: 1.75rem !important;
+  line-height: 1.25 !important;
+  font-weight: 800 !important;
+}
+
+h3 {
+  font-size: 1.35rem !important;
+  font-weight: 800 !important;
+}
+
+/* Form labels */
+label {
+  font-size: 1.25rem !important;
+  font-weight: 800 !important;
+  line-height: 1.6 !important;
+}
+
+/* Inputs */
+input,
+textarea {
+  font-size: 1.2rem !important;
+  font-weight: 500 !important;
+  line-height: 1.8 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  font-size: 1.1rem !important;
+  opacity: 0.65;
+  font-weight: 500;
+}
+
+/* Gift cards */
+button {
+  font-size: 1.2rem !important;
+  font-weight: 800 !important;
+}
+
+/* Gift emoji */
+button span:first-child,
+[role="button"] span:first-child {
+  font-size: 2rem;
+}
+
+/* Better spacing and readability */
+p {
+  line-height: 1.8 !important;
+}
+
+/* Premium birthday background decoration */
+body {
+  background:
+    radial-gradient(circle at 8% 8%, rgba(255, 70, 130, 0.13), transparent 18%),
+    radial-gradient(circle at 92% 10%, rgba(255, 190, 60, 0.14), transparent 18%),
+    radial-gradient(circle at 10% 90%, rgba(255, 100, 170, 0.10), transparent 20%),
+    radial-gradient(circle at 90% 88%, rgba(255, 210, 80, 0.10), transparent 20%),
+    linear-gradient(135deg, #fff7fb 0%, #fff0f6 48%, #fffaf0 100%) !important;
+}
+
+/* Soft premium cards */
+.rounded-xl,
+.rounded-2xl,
+.rounded-3xl {
+  box-shadow:
+    0 12px 35px rgba(230, 60, 120, 0.08),
+    0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+/* Better buttons on mobile */
+button {
+  min-height: 50px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Mobile readability for elderly users */
+@media (max-width: 640px) {
+  h1 {
+    font-size: 2.8rem !important;
+  }
+
+  h2 {
+    font-size: 1.5rem !important;
+  }
+
+  label {
+    font-size: 1.15rem !important;
+  }
+
+  input,
+  textarea {
+    font-size: 1.1rem !important;
+  }
+
+  button {
+    font-size: 1.1rem !important;
+    min-height: 56px;
+  }
+}
+
